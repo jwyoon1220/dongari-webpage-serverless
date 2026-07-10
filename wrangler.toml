@@ -1,0 +1,12 @@
+name = "dongari-webpage-api"
+main = "src/index.js"
+compatibility_date = "2026-07-01"
+
+routes = [
+  { pattern = "2026itprgm.parin.asia/api/*", zone_name = "parin.asia" }
+]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "dongari_community"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
